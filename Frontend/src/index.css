@@ -1,0 +1,28 @@
+* {
+  padding: 0; 
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body, html, :root {
+  height: 100%;
+  width: 100%;
+  background: var(--bg);
+  color: var(--T);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+:root {
+  --bg: #070007;
+  --T: #f5f5eb;
+  --CBG: #ebebeb;
+  --CT: #000000;
+  --bor: #aba0bd;
+  --Btn:#7e069f;
+
+  /* box shadow */
+
+  --Shadow: box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px, rgba(0, 0, 0, 0.23) 0px 6px 6px;
+}
+
+
